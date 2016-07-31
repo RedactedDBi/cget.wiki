@@ -11,7 +11,7 @@
 	"source": "src",
 	"dependencies": {
 		"example/lua": "^5.0",
-		"example/gpu-profiler"
+		"example/gpu-profiler": "~1.0"
 	}
 }
 ```
