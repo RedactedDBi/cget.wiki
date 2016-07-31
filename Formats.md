@@ -1,12 +1,14 @@
 # Package Format
 
+Inspired by the [dub format](https://code.dlang.org/package-format?lang=json)
+
 ```
 {
 	"name": "example/my-cool-project",
 	"homepage": "http://mycoolproject.com",
 	"authors": ["Some Dude"],
 	"license": "MIT",
-	"type": "project",
+	"type": "package",
 	"description": "An example of a project descriptor, for sharing",
 	"source": "src",
 	"dependencies": {
