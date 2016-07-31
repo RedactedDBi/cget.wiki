@@ -2,6 +2,7 @@
 
 Inspired by the [dub format](https://code.dlang.org/package-format?lang=json)
 
+## Basic universal usage
 ```
 {
 	"name": "example/my-cool-project",
@@ -17,3 +18,15 @@ Inspired by the [dub format](https://code.dlang.org/package-format?lang=json)
 	}
 }
 ```
+
+## Minimum for consumer usage, w/ dependency
+```
+{
+	"dependencies": {
+		"example/lua": "^5.0"
+	}
+}
+```
+
+
+
